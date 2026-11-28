@@ -1,2 +1,2 @@
 # Machine-learning-with-Selina
-let us our fresh machine learning journey with Selinaa
+let us  start our fresh machine learning journey with Selinaa
